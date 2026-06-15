@@ -1,0 +1,8 @@
+stages:
+  - test
+
+scheduled_job:
+  stage: test
+  script:
+    - echo "Scheduled Pipeline Running..."
+    - date 
